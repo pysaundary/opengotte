@@ -1,0 +1,45 @@
+[llm]
+provider = "ollama"
+model = "qwen3-coder:latest"
+profile = "coding"
+
+[providers.ollama]
+base_url = "http://localhost:11434"
+
+[providers.llamacpp]
+base_url = "http://localhost:8080"
+
+[providers.openai]
+api_key = ""
+base_url = "https://api.openai.com/v1"
+
+[providers.anthropic]
+api_key = ""
+
+[providers.gemini]
+api_key = ""
+
+[providers.groq]
+api_key = ""
+
+[profiles.coding]
+temperature = 0.1
+top_p = 0.95
+max_tokens = 8192
+
+[profiles.general]
+temperature = 0.2
+top_p = 0.95
+max_tokens = 4096
+
+[profiles.creative]
+temperature = 0.8
+top_p = 0.98
+max_tokens = 4096
+
+[ui]
+theme = "default"
+show_banner = true
+
+[workspace]
+auto_detect_git = true
